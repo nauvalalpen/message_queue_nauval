@@ -1,0 +1,1434 @@
+2026-03-27 21:14:38.328 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 21:14:38.332 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 21:14:38.353 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 21:14:38.353 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 21:14:40.061 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 21:14:40.062 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 21:15:14.146 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 21:15:14.161 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 21:15:14.182 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 21:15:14.183 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 21:15:15.788 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 21:15:15.788 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 21:22:00.113 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 21:22:00.126 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 21:22:00.145 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 21:22:00.145 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 21:22:01.664 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 21:22:01.664 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 21:23:59.575 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 21:23:59.578 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 21:23:59.599 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 21:23:59.600 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 21:24:01.147 [main] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: TEST-SERVICE
+2026-03-27 21:24:01.233 [main] ERROR c.m.c.NotificationConsumerManager - [TEST-SERVICE] Consumer error occurred
+java.lang.RuntimeException: Test error
+	at com.messagequeue.consumer.NotificationConsumerManagerTest.testOnError(NotificationConsumerManagerTest.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-03-27 21:24:01.248 [main] DEBUG c.m.c.NotificationConsumerManager - [TEST-SERVICE] Received message: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:24:01.248703200Z}
+2026-03-27 21:24:01.264 [main] INFO  c.m.c.NotificationConsumerManager - [TEST-SERVICE] Message processed successfully for orderId: ORD-123
+2026-03-27 21:24:01.300 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 21:24:01.300 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 21:24:01.392 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:24:01.392426400Z}
+2026-03-27 21:24:01.393 [main] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORD-123
+2026-03-27 21:24:01.410 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:24:01.405011200Z}
+2026-03-27 21:24:01.931 [main] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: TEST-SERVICE
+2026-03-27 21:24:01.997 [main] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 21:24:01.997 [main] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Test', timestamp=2026-03-27T14:24:01.997743800Z}
+2026-03-27 21:24:13.496 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 21:24:13.499 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 21:24:13.516 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 21:24:13.516 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 21:24:14.898 [main] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: TEST-SERVICE
+2026-03-27 21:24:14.969 [main] ERROR c.m.c.NotificationConsumerManager - [TEST-SERVICE] Consumer error occurred
+java.lang.RuntimeException: Test error
+	at com.messagequeue.consumer.NotificationConsumerManagerTest.testOnError(NotificationConsumerManagerTest.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-03-27 21:24:14.989 [main] DEBUG c.m.c.NotificationConsumerManager - [TEST-SERVICE] Received message: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:24:14.989177900Z}
+2026-03-27 21:24:14.996 [main] INFO  c.m.c.NotificationConsumerManager - [TEST-SERVICE] Message processed successfully for orderId: ORD-123
+2026-03-27 21:24:15.023 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 21:24:15.024 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 21:24:15.102 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:24:15.102213Z}
+2026-03-27 21:24:15.102 [main] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORD-123
+2026-03-27 21:24:15.117 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:24:15.109778900Z}
+2026-03-27 21:24:15.565 [main] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: TEST-SERVICE
+2026-03-27 21:24:15.632 [main] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 21:24:15.636 [main] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Test', timestamp=2026-03-27T14:24:15.636180500Z}
+2026-03-27 21:26:28.076 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 21:26:28.080 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 21:26:28.095 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 21:26:28.095 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 21:26:29.503 [main] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: TEST-SERVICE
+2026-03-27 21:26:29.585 [main] ERROR c.m.c.NotificationConsumerManager - [TEST-SERVICE] Consumer error occurred
+java.lang.RuntimeException: Test error
+	at com.messagequeue.consumer.NotificationConsumerManagerTest.testOnError(NotificationConsumerManagerTest.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-03-27 21:26:29.601 [main] DEBUG c.m.c.NotificationConsumerManager - [TEST-SERVICE] Received message: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:26:29.601732300Z}
+2026-03-27 21:26:29.601 [main] INFO  c.m.c.NotificationConsumerManager - [TEST-SERVICE] Message processed successfully for orderId: ORD-123
+2026-03-27 21:26:29.643 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 21:26:29.643 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 21:26:29.724 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:26:29.724643400Z}
+2026-03-27 21:26:29.724 [main] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORD-123
+2026-03-27 21:26:29.745 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:26:29.735595700Z}
+2026-03-27 21:26:30.184 [main] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: TEST-SERVICE
+2026-03-27 21:26:30.266 [main] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 21:26:30.278 [main] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Test', timestamp=2026-03-27T14:26:30.277595800Z}
+2026-03-27 21:27:06.523 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 21:27:06.526 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 21:27:06.552 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 21:27:06.552 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 21:27:08.027 [main] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: TEST-SERVICE
+2026-03-27 21:27:08.110 [main] ERROR c.m.c.NotificationConsumerManager - [TEST-SERVICE] Consumer error occurred
+java.lang.RuntimeException: Test error
+	at com.messagequeue.consumer.NotificationConsumerManagerTest.testOnError(NotificationConsumerManagerTest.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-03-27 21:27:08.132 [main] DEBUG c.m.c.NotificationConsumerManager - [TEST-SERVICE] Received message: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:27:08.132035100Z}
+2026-03-27 21:27:08.141 [main] INFO  c.m.c.NotificationConsumerManager - [TEST-SERVICE] Message processed successfully for orderId: ORD-123
+2026-03-27 21:27:08.171 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 21:27:08.171 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 21:27:08.242 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:27:08.242649500Z}
+2026-03-27 21:27:08.242 [main] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORD-123
+2026-03-27 21:27:08.258 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:27:08.251606400Z}
+2026-03-27 21:27:08.683 [main] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: TEST-SERVICE
+2026-03-27 21:27:08.726 [main] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 21:27:08.733 [main] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Test', timestamp=2026-03-27T14:27:08.733823100Z}
+2026-03-27 21:27:48.703 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 21:27:48.703 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 21:27:48.721 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 21:27:48.721 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 21:27:50.139 [main] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: TEST-SERVICE
+2026-03-27 21:27:50.226 [main] ERROR c.m.c.NotificationConsumerManager - [TEST-SERVICE] Consumer error occurred
+java.lang.RuntimeException: Test error
+	at com.messagequeue.consumer.NotificationConsumerManagerTest.testOnError(NotificationConsumerManagerTest.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-03-27 21:27:50.243 [main] DEBUG c.m.c.NotificationConsumerManager - [TEST-SERVICE] Received message: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:27:50.243369100Z}
+2026-03-27 21:27:50.248 [main] INFO  c.m.c.NotificationConsumerManager - [TEST-SERVICE] Message processed successfully for orderId: ORD-123
+2026-03-27 21:27:50.289 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 21:27:50.290 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 21:27:50.367 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:27:50.367416600Z}
+2026-03-27 21:27:50.372 [main] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORD-123
+2026-03-27 21:27:50.391 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:27:50.380413800Z}
+2026-03-27 21:27:50.783 [main] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: TEST-SERVICE
+2026-03-27 21:27:50.838 [main] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 21:27:50.838 [main] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Test', timestamp=2026-03-27T14:27:50.838071300Z}
+2026-03-27 21:30:55.770 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/', exchangeName='notifications', port=8080}
+2026-03-27 21:30:55.770 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/
+2026-03-27 21:30:55.903 [AMQP Connection 127.0.0.1:5672] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Socket closed)
+2026-03-27 21:30:55.917 [AMQP Connection 0:0:0:0:0:0:0:1:5672] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Socket closed)
+2026-03-27 21:30:55.917 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.config.RabbitMQConnectionFactory - Failed to establish RabbitMQ connection: null
+java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:132)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:128)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:150)
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:442)
+	at com.rabbitmq.client.impl.recovery.RecoveryAwareAMQConnectionFactory.newConnection(RecoveryAwareAMQConnectionFactory.java:65)
+	at com.rabbitmq.client.impl.recovery.AutorecoveringConnection.init(AutorecoveringConnection.java:160)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1227)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1184)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1142)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1306)
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:38)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:36)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost  not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:505)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:296)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	... 11 common frames omitted
+2026-03-27 21:30:55.921 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+com.messagequeue.exception.RabbitMQConnectionException: Failed to establish RabbitMQ connection: null
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:45)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:36)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:132)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:128)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:150)
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:442)
+	at com.rabbitmq.client.impl.recovery.RecoveryAwareAMQConnectionFactory.newConnection(RecoveryAwareAMQConnectionFactory.java:65)
+	at com.rabbitmq.client.impl.recovery.AutorecoveringConnection.init(AutorecoveringConnection.java:160)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1227)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1184)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1142)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1306)
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:38)
+	... 3 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost  not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:505)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:296)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	... 11 common frames omitted
+2026-03-27 21:32:19.984 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/', exchangeName='notifications', port=8080}
+2026-03-27 21:32:19.984 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/
+2026-03-27 21:32:20.114 [AMQP Connection 0:0:0:0:0:0:0:1:5672] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Socket closed)
+2026-03-27 21:32:20.125 [AMQP Connection 127.0.0.1:5672] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Socket closed)
+2026-03-27 21:32:20.125 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.config.RabbitMQConnectionFactory - Failed to establish RabbitMQ connection: null
+java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:132)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:128)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:150)
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:442)
+	at com.rabbitmq.client.impl.recovery.RecoveryAwareAMQConnectionFactory.newConnection(RecoveryAwareAMQConnectionFactory.java:65)
+	at com.rabbitmq.client.impl.recovery.AutorecoveringConnection.init(AutorecoveringConnection.java:160)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1227)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1184)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1142)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1306)
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:38)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:36)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost  not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:505)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:296)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	... 11 common frames omitted
+2026-03-27 21:32:20.128 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+com.messagequeue.exception.RabbitMQConnectionException: Failed to establish RabbitMQ connection: null
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:45)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:36)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:132)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:128)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:150)
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:442)
+	at com.rabbitmq.client.impl.recovery.RecoveryAwareAMQConnectionFactory.newConnection(RecoveryAwareAMQConnectionFactory.java:65)
+	at com.rabbitmq.client.impl.recovery.AutorecoveringConnection.init(AutorecoveringConnection.java:160)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1227)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1184)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1142)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1306)
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:38)
+	... 3 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost  not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:505)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:296)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	... 11 common frames omitted
+2026-03-27 21:32:57.938 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/', exchangeName='notifications', port=8080}
+2026-03-27 21:32:57.954 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/
+2026-03-27 21:32:58.067 [AMQP Connection 127.0.0.1:5672] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Connection reset)
+2026-03-27 21:32:58.079 [AMQP Connection 0:0:0:0:0:0:0:1:5672] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Socket closed)
+2026-03-27 21:32:58.079 [RabbitMQ Error On Write Thread] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Socket closed)
+2026-03-27 21:32:58.079 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.config.RabbitMQConnectionFactory - Failed to establish RabbitMQ connection: null
+java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:132)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:128)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:150)
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:442)
+	at com.rabbitmq.client.impl.recovery.RecoveryAwareAMQConnectionFactory.newConnection(RecoveryAwareAMQConnectionFactory.java:65)
+	at com.rabbitmq.client.impl.recovery.AutorecoveringConnection.init(AutorecoveringConnection.java:160)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1227)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1184)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1142)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1306)
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:38)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:36)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost  not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:505)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:296)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	... 11 common frames omitted
+2026-03-27 21:32:58.084 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+com.messagequeue.exception.RabbitMQConnectionException: Failed to establish RabbitMQ connection: null
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:45)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:36)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:132)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:128)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:150)
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:442)
+	at com.rabbitmq.client.impl.recovery.RecoveryAwareAMQConnectionFactory.newConnection(RecoveryAwareAMQConnectionFactory.java:65)
+	at com.rabbitmq.client.impl.recovery.AutorecoveringConnection.init(AutorecoveringConnection.java:160)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1227)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1184)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1142)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1306)
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:38)
+	... 3 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost  not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:505)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:296)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	... 11 common frames omitted
+2026-03-27 21:33:08.684 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/', exchangeName='notifications', port=8080}
+2026-03-27 21:33:08.693 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/
+2026-03-27 21:33:08.805 [AMQP Connection 0:0:0:0:0:0:0:1:5672] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Socket closed)
+2026-03-27 21:33:08.805 [AMQP Connection 127.0.0.1:5672] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Socket closed)
+2026-03-27 21:33:08.805 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.config.RabbitMQConnectionFactory - Failed to establish RabbitMQ connection: null
+java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:132)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:128)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:150)
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:442)
+	at com.rabbitmq.client.impl.recovery.RecoveryAwareAMQConnectionFactory.newConnection(RecoveryAwareAMQConnectionFactory.java:65)
+	at com.rabbitmq.client.impl.recovery.AutorecoveringConnection.init(AutorecoveringConnection.java:160)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1227)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1184)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1142)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1306)
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:38)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:36)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost  not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:505)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:296)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	... 11 common frames omitted
+2026-03-27 21:33:08.816 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+com.messagequeue.exception.RabbitMQConnectionException: Failed to establish RabbitMQ connection: null
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:45)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:36)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:132)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:128)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:150)
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:442)
+	at com.rabbitmq.client.impl.recovery.RecoveryAwareAMQConnectionFactory.newConnection(RecoveryAwareAMQConnectionFactory.java:65)
+	at com.rabbitmq.client.impl.recovery.AutorecoveringConnection.init(AutorecoveringConnection.java:160)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1227)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1184)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1142)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1306)
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:38)
+	... 3 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost  not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:505)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:296)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	... 11 common frames omitted
+2026-03-27 21:33:19.426 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/', exchangeName='notifications', port=8080}
+2026-03-27 21:33:19.441 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/
+2026-03-27 21:33:19.588 [AMQP Connection 0:0:0:0:0:0:0:1:5672] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Socket closed)
+2026-03-27 21:33:19.589 [AMQP Connection 127.0.0.1:5672] WARN  c.r.c.impl.ForgivingExceptionHandler - An unexpected connection driver error occurred (Exception message: Socket closed)
+2026-03-27 21:33:19.589 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.config.RabbitMQConnectionFactory - Failed to establish RabbitMQ connection: null
+java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:132)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:128)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:150)
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:442)
+	at com.rabbitmq.client.impl.recovery.RecoveryAwareAMQConnectionFactory.newConnection(RecoveryAwareAMQConnectionFactory.java:65)
+	at com.rabbitmq.client.impl.recovery.AutorecoveringConnection.init(AutorecoveringConnection.java:160)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1227)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1184)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1142)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1306)
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:38)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:36)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost  not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:505)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:296)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	... 11 common frames omitted
+2026-03-27 21:33:19.592 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+com.messagequeue.exception.RabbitMQConnectionException: Failed to establish RabbitMQ connection: null
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:45)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:36)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:132)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:128)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:150)
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:442)
+	at com.rabbitmq.client.impl.recovery.RecoveryAwareAMQConnectionFactory.newConnection(RecoveryAwareAMQConnectionFactory.java:65)
+	at com.rabbitmq.client.impl.recovery.AutorecoveringConnection.init(AutorecoveringConnection.java:160)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1227)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1184)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1142)
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1306)
+	at com.messagequeue.config.RabbitMQConnectionFactory.createConnection(RabbitMQConnectionFactory.java:38)
+	... 3 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost  not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:505)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:296)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:144)
+	... 11 common frames omitted
+2026-03-27 21:38:43.546 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 21:38:43.550 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 21:38:43.570 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 21:38:43.571 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 21:38:45.083 [main] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: TEST-SERVICE
+2026-03-27 21:38:45.138 [main] ERROR c.m.c.NotificationConsumerManager - [TEST-SERVICE] Consumer error occurred
+java.lang.RuntimeException: Test error
+	at com.messagequeue.consumer.NotificationConsumerManagerTest.testOnError(NotificationConsumerManagerTest.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-03-27 21:38:45.162 [main] DEBUG c.m.c.NotificationConsumerManager - [TEST-SERVICE] Received message: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:38:45.162345900Z}
+2026-03-27 21:38:45.170 [main] INFO  c.m.c.NotificationConsumerManager - [TEST-SERVICE] Message processed successfully for orderId: ORD-123
+2026-03-27 21:38:45.199 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 21:38:45.199 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 21:38:45.262 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:38:45.262551500Z}
+2026-03-27 21:38:45.262 [main] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORD-123
+2026-03-27 21:38:45.278 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T14:38:45.271490900Z}
+2026-03-27 21:38:45.750 [main] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: TEST-SERVICE
+2026-03-27 21:38:45.794 [main] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 21:38:45.801 [main] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Test', timestamp=2026-03-27T14:38:45.800558600Z}
+2026-03-27 21:38:55.784 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:38:55.784 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:38:55.920 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:38:56.038 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.HttpServerRunner - HTTP Server started on port 8080
+2026-03-27 21:38:56.038 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Publisher running on port 8080
+2026-03-27 21:38:56.038 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Send POST requests to http://localhost:8080/publish
+2026-03-27 21:38:56.038 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Press Enter to shutdown...
+2026-03-27 21:39:19.714 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:39:19.722 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:39:19.830 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:39:19.881 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 21:41:22.876 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:41:22.889 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:41:22.988 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:41:23.101 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.HttpServerRunner - HTTP Server started on port 8080
+2026-03-27 21:41:23.101 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Publisher running on port 8080
+2026-03-27 21:41:23.101 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Send POST requests to http://localhost:8080/publish
+2026-03-27 21:41:23.101 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Press Enter to shutdown...
+2026-03-27 21:41:51.135 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:41:51.135 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:41:51.256 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:41:51.299 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 21:46:09.059 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:46:09.070 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:46:09.264 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:46:09.438 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.HttpServerRunner - HTTP Server started on port 8080
+2026-03-27 21:46:09.438 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Publisher running on port 8080
+2026-03-27 21:46:09.438 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Send POST requests to http://localhost:8080/publish
+2026-03-27 21:46:09.438 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Press Enter to shutdown...
+2026-03-27 21:46:12.375 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:46:12.390 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:46:12.596 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:46:12.669 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 21:46:14.939 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:46:14.953 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:46:15.120 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:46:15.210 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 21:46:16.338 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:46:16.349 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:46:16.465 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:46:16.535 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 21:47:53.096 [HTTP-Dispatcher] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T14:47:53.096054700Z}
+2026-03-27 21:47:53.148 [HTTP-Dispatcher] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T14:47:53.096054700Z}
+2026-03-27 21:47:53.157 [HTTP-Dispatcher] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORDER-12345
+2026-03-27 21:52:38.465 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.util.NoSuchElementException: No line found
+	at java.base/java.util.Scanner.nextLine(Scanner.java:1660)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:53)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 21:54:32.598 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:54:32.598 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:54:32.773 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:54:32.885 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.HttpServerRunner - HTTP Server started on port 8080
+2026-03-27 21:54:32.885 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Publisher running on port 8080
+2026-03-27 21:54:32.885 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Send POST requests to http://localhost:8080/publish
+2026-03-27 21:54:32.885 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Press Enter to shutdown...
+2026-03-27 21:54:37.743 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:54:37.770 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:54:37.954 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:54:38.023 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 21:54:39.908 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:54:39.918 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:54:40.076 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:54:40.129 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 21:54:41.350 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 21:54:41.356 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 21:54:41.458 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 21:54:41.490 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 21:59:16.239 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.HttpServerRunner - HTTP Server stopped
+2026-03-27 21:59:16.245 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 21:59:16.246 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Publisher shutdown gracefully
+2026-03-27 22:02:49.587 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 22:02:49.587 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 22:02:49.697 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:02:49.808 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.HttpServerRunner - HTTP Server started on port 8080
+2026-03-27 22:02:49.808 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Publisher running on port 8080
+2026-03-27 22:02:49.808 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Send POST requests to http://localhost:8080/publish
+2026-03-27 22:02:49.808 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Press Enter to shutdown...
+2026-03-27 22:02:54.287 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 22:02:54.309 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 22:02:54.491 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:02:54.561 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 22:02:57.728 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 22:02:57.739 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 22:02:57.882 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:02:57.945 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 22:03:00.576 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 22:03:00.592 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 22:03:00.802 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:03:00.889 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 22:05:44.731 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 22:05:44.731 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 22:05:44.752 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 22:05:44.753 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 22:05:46.251 [main] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: TEST-SERVICE
+2026-03-27 22:05:46.316 [main] ERROR c.m.c.NotificationConsumerManager - [TEST-SERVICE] Consumer error occurred
+java.lang.RuntimeException: Test error
+	at com.messagequeue.consumer.NotificationConsumerManagerTest.testOnError(NotificationConsumerManagerTest.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-03-27 22:05:46.341 [main] DEBUG c.m.c.NotificationConsumerManager - [TEST-SERVICE] Received message: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T15:05:46.341235400Z}
+2026-03-27 22:05:46.351 [main] INFO  c.m.c.NotificationConsumerManager - [TEST-SERVICE] Message processed successfully for orderId: ORD-123
+2026-03-27 22:05:46.387 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 22:05:46.388 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 22:05:46.466 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T15:05:46.466197Z}
+2026-03-27 22:05:46.467 [main] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORD-123
+2026-03-27 22:05:46.479 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T15:05:46.476614400Z}
+2026-03-27 22:05:47.014 [main] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: TEST-SERVICE
+2026-03-27 22:05:47.069 [main] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 22:05:47.082 [main] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Test', timestamp=2026-03-27T15:05:47.080627500Z}
+2026-03-27 22:06:26.198 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 22:06:26.198 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 22:06:26.220 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 22:06:26.220 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 22:06:27.558 [main] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: TEST-SERVICE
+2026-03-27 22:06:27.641 [main] ERROR c.m.c.NotificationConsumerManager - [TEST-SERVICE] Consumer error occurred
+java.lang.RuntimeException: Test error
+	at com.messagequeue.consumer.NotificationConsumerManagerTest.testOnError(NotificationConsumerManagerTest.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-03-27 22:06:27.667 [main] DEBUG c.m.c.NotificationConsumerManager - [TEST-SERVICE] Received message: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T15:06:27.667128200Z}
+2026-03-27 22:06:27.675 [main] INFO  c.m.c.NotificationConsumerManager - [TEST-SERVICE] Message processed successfully for orderId: ORD-123
+2026-03-27 22:06:27.703 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 22:06:27.703 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 22:06:27.768 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T15:06:27.768219100Z}
+2026-03-27 22:06:27.768 [main] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORD-123
+2026-03-27 22:06:27.781 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T15:06:27.777241300Z}
+2026-03-27 22:06:28.162 [main] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: TEST-SERVICE
+2026-03-27 22:06:28.242 [main] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 22:06:28.254 [main] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Test', timestamp=2026-03-27T15:06:28.254397100Z}
+2026-03-27 22:06:46.173 [main] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USR-456 for order: ORD-123
+2026-03-27 22:06:46.180 [main] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Content
+2026-03-27 22:06:46.198 [main] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USR-456 for order: ORD-123
+2026-03-27 22:06:46.198 [main] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Content
+2026-03-27 22:06:47.576 [main] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: TEST-SERVICE
+2026-03-27 22:06:47.673 [main] ERROR c.m.c.NotificationConsumerManager - [TEST-SERVICE] Consumer error occurred
+java.lang.RuntimeException: Test error
+	at com.messagequeue.consumer.NotificationConsumerManagerTest.testOnError(NotificationConsumerManagerTest.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-03-27 22:06:47.702 [main] DEBUG c.m.c.NotificationConsumerManager - [TEST-SERVICE] Received message: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T15:06:47.701279500Z}
+2026-03-27 22:06:47.706 [main] INFO  c.m.c.NotificationConsumerManager - [TEST-SERVICE] Message processed successfully for orderId: ORD-123
+2026-03-27 22:06:47.730 [main] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USR-456 for order: ORD-123
+2026-03-27 22:06:47.730 [main] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Content
+2026-03-27 22:06:47.807 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T15:06:47.807551900Z}
+2026-03-27 22:06:47.807 [main] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORD-123
+2026-03-27 22:06:47.824 [main] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Content', timestamp=2026-03-27T15:06:47.818485300Z}
+2026-03-27 22:06:48.206 [main] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: TEST-SERVICE
+2026-03-27 22:06:48.254 [main] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 22:06:48.254 [main] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORD-123', userId='USR-456', content='Test', timestamp=2026-03-27T15:06:48.254846900Z}
+2026-03-27 22:07:28.534 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 22:07:28.535 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 22:07:28.644 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:07:28.755 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.HttpServerRunner - HTTP Server started on port 8080
+2026-03-27 22:07:28.755 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Publisher running on port 8080
+2026-03-27 22:07:28.755 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Send POST requests to http://localhost:8080/publish
+2026-03-27 22:07:28.755 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Press Enter to shutdown...
+2026-03-27 22:07:33.225 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 22:07:33.236 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 22:07:33.398 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:07:33.451 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 22:07:36.374 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 22:07:36.388 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 22:07:36.540 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:07:36.612 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 22:07:39.171 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://guest:guest@localhost:5672/%2f', exchangeName='notifications', port=8080}
+2026-03-27 22:07:39.182 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://guest:guest@localhost:5672/%2f
+2026-03-27 22:07:39.325 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:07:39.373 [com.messagequeue.producer.PublisherApplication.main()] ERROR c.m.producer.PublisherApplication - Fatal error in publisher application
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:573)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at jdk.httpserver/sun.net.httpserver.ServerImpl.<init>(ServerImpl.java:144)
+	at jdk.httpserver/sun.net.httpserver.HttpServerImpl.<init>(HttpServerImpl.java:50)
+	at jdk.httpserver/sun.net.httpserver.DefaultHttpServerProvider.createHttpServer(DefaultHttpServerProvider.java:35)
+	at jdk.httpserver/com.sun.net.httpserver.HttpServer.create(HttpServer.java:152)
+	at com.messagequeue.producer.HttpServerRunner.start(HttpServerRunner.java:43)
+	at com.messagequeue.producer.PublisherApplication.main(PublisherApplication.java:45)
+	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-03-27 22:25:38.056 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Starting Publisher Application with config: ApplicationConfiguration{rabbitmqUrl='amqp://localhost', exchangeName='notifications', port=8080}
+2026-03-27 22:25:38.074 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://localhost
+2026-03-27 22:25:38.224 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:25:38.345 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.HttpServerRunner - HTTP Server started on port 8080
+2026-03-27 22:25:38.352 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Publisher running on port 8080
+2026-03-27 22:25:38.352 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Send POST requests to http://localhost:8080/publish
+2026-03-27 22:25:38.356 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Press Enter to shutdown...
+2026-03-27 22:25:42.495 [com.messagequeue.consumer.EmailConsumerApplication.main()] INFO  c.m.c.EmailConsumerApplication - Starting EMAIL Consumer with config: ConsumerConfiguration{rabbitmqUrl='amqp://localhost', exchangeName='notifications'}
+2026-03-27 22:25:42.495 [com.messagequeue.consumer.EmailConsumerApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://localhost
+2026-03-27 22:25:42.623 [com.messagequeue.consumer.EmailConsumerApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:25:42.662 [com.messagequeue.consumer.EmailConsumerApplication.main()] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: EMAIL
+2026-03-27 22:25:42.705 [com.messagequeue.consumer.EmailConsumerApplication.main()] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: EMAIL
+2026-03-27 22:25:42.716 [com.messagequeue.consumer.EmailConsumerApplication.main()] INFO  c.m.c.EmailConsumerApplication - [EMAIL] Consumer listening for messages...
+2026-03-27 22:25:42.732 [pool-1-thread-4] DEBUG c.m.c.NotificationConsumerManager - [EMAIL] Received message: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T14:47:53.096054700Z}
+2026-03-27 22:25:42.732 [pool-1-thread-4] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USER-67890 for order: ORDER-12345
+2026-03-27 22:25:42.732 [pool-1-thread-4] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Your order has been confirmed
+2026-03-27 22:25:42.732 [pool-1-thread-4] INFO  c.m.c.NotificationConsumerManager - [EMAIL] Message processed successfully for orderId: ORDER-12345
+2026-03-27 22:25:42.732 [pool-1-thread-4] DEBUG c.m.queue.RabbitMQMessageQueue - Message acknowledged: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T14:47:53.096054700Z}
+2026-03-27 22:25:45.861 [com.messagequeue.consumer.SmsConsumerApplication.main()] INFO  c.m.consumer.SmsConsumerApplication - Starting SMS Consumer with config: ConsumerConfiguration{rabbitmqUrl='amqp://localhost', exchangeName='notifications'}
+2026-03-27 22:25:45.861 [com.messagequeue.consumer.SmsConsumerApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://localhost
+2026-03-27 22:25:46.013 [com.messagequeue.consumer.SmsConsumerApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:25:46.045 [com.messagequeue.consumer.SmsConsumerApplication.main()] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: SMS
+2026-03-27 22:25:46.075 [com.messagequeue.consumer.SmsConsumerApplication.main()] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: SMS
+2026-03-27 22:25:46.075 [com.messagequeue.consumer.SmsConsumerApplication.main()] INFO  c.m.consumer.SmsConsumerApplication - [SMS] Consumer listening for messages...
+2026-03-27 22:25:46.092 [pool-1-thread-4] DEBUG c.m.c.NotificationConsumerManager - [SMS] Received message: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T14:47:53.096054700Z}
+2026-03-27 22:25:46.095 [pool-1-thread-4] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USER-67890 for order: ORDER-12345
+2026-03-27 22:25:46.095 [pool-1-thread-4] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Your order has been confirmed
+2026-03-27 22:25:46.095 [pool-1-thread-4] INFO  c.m.c.NotificationConsumerManager - [SMS] Message processed successfully for orderId: ORDER-12345
+2026-03-27 22:25:46.095 [pool-1-thread-4] DEBUG c.m.queue.RabbitMQMessageQueue - Message acknowledged: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T14:47:53.096054700Z}
+2026-03-27 22:25:48.604 [com.messagequeue.consumer.FcmConsumerApplication.main()] INFO  c.m.consumer.FcmConsumerApplication - Starting FCM Consumer with config: ConsumerConfiguration{rabbitmqUrl='amqp://localhost', exchangeName='notifications'}
+2026-03-27 22:25:48.605 [com.messagequeue.consumer.FcmConsumerApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Connecting to RabbitMQ at: amqp://localhost
+2026-03-27 22:25:48.714 [com.messagequeue.consumer.FcmConsumerApplication.main()] INFO  c.m.config.RabbitMQConnectionFactory - Successfully connected to RabbitMQ
+2026-03-27 22:25:48.751 [com.messagequeue.consumer.FcmConsumerApplication.main()] INFO  c.m.c.NotificationConsumerManager - Starting message consumption for service: FCM
+2026-03-27 22:25:48.762 [com.messagequeue.consumer.FcmConsumerApplication.main()] INFO  c.m.queue.RabbitMQMessageQueue - Started consuming messages for service: FCM
+2026-03-27 22:25:48.771 [com.messagequeue.consumer.FcmConsumerApplication.main()] INFO  c.m.consumer.FcmConsumerApplication - [FCM] Consumer listening for messages...
+2026-03-27 22:25:48.779 [pool-1-thread-4] DEBUG c.m.c.NotificationConsumerManager - [FCM] Received message: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T14:47:53.096054700Z}
+2026-03-27 22:25:48.785 [pool-1-thread-4] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USER-67890 for order: ORDER-12345
+2026-03-27 22:25:48.785 [pool-1-thread-4] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Your order has been confirmed
+2026-03-27 22:25:48.785 [pool-1-thread-4] INFO  c.m.c.NotificationConsumerManager - [FCM] Message processed successfully for orderId: ORDER-12345
+2026-03-27 22:25:48.785 [pool-1-thread-4] DEBUG c.m.queue.RabbitMQMessageQueue - Message acknowledged: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T14:47:53.096054700Z}
+2026-03-27 22:26:02.901 [HTTP-Dispatcher] DEBUG c.m.p.DefaultNotificationPublisher - Publishing notification: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T15:26:02.901620200Z}
+2026-03-27 22:26:02.935 [HTTP-Dispatcher] DEBUG c.m.queue.RabbitMQMessageQueue - Message published successfully: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T15:26:02.901620200Z}
+2026-03-27 22:26:02.942 [pool-1-thread-5] DEBUG c.m.c.NotificationConsumerManager - [EMAIL] Received message: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T15:26:02.901620200Z}
+2026-03-27 22:26:02.943 [pool-1-thread-5] DEBUG c.m.c.NotificationConsumerManager - [FCM] Received message: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T15:26:02.901620200Z}
+2026-03-27 22:26:02.944 [pool-1-thread-5] INFO  c.m.consumer.EmailNotificationSender - [EMAIL] Sending notification to user: USER-67890 for order: ORDER-12345
+2026-03-27 22:26:02.944 [pool-1-thread-5] DEBUG c.m.c.NotificationConsumerManager - [SMS] Received message: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T15:26:02.901620200Z}
+2026-03-27 22:26:02.945 [pool-1-thread-5] INFO  c.m.consumer.FcmNotificationSender - [FCM] Sending push notification to user: USER-67890 for order: ORDER-12345
+2026-03-27 22:26:02.946 [pool-1-thread-5] INFO  c.m.consumer.SmsNotificationSender - [SMS] Sending SMS notification to user: USER-67890 for order: ORDER-12345
+2026-03-27 22:26:02.947 [pool-1-thread-5] DEBUG c.m.consumer.EmailNotificationSender - [EMAIL] Content: Your order has been confirmed
+2026-03-27 22:26:02.947 [pool-1-thread-5] DEBUG c.m.consumer.FcmNotificationSender - [FCM] Content: Your order has been confirmed
+2026-03-27 22:26:02.947 [HTTP-Dispatcher] INFO  c.m.p.DefaultNotificationPublisher - Notification published successfully for orderId: ORDER-12345
+2026-03-27 22:26:02.947 [pool-1-thread-5] DEBUG c.m.consumer.SmsNotificationSender - [SMS] Content: Your order has been confirmed
+2026-03-27 22:26:02.948 [pool-1-thread-5] INFO  c.m.c.NotificationConsumerManager - [EMAIL] Message processed successfully for orderId: ORDER-12345
+2026-03-27 22:26:02.948 [pool-1-thread-5] INFO  c.m.c.NotificationConsumerManager - [FCM] Message processed successfully for orderId: ORDER-12345
+2026-03-27 22:26:02.948 [pool-1-thread-5] INFO  c.m.c.NotificationConsumerManager - [SMS] Message processed successfully for orderId: ORDER-12345
+2026-03-27 22:26:02.949 [pool-1-thread-5] DEBUG c.m.queue.RabbitMQMessageQueue - Message acknowledged: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T15:26:02.901620200Z}
+2026-03-27 22:26:02.950 [pool-1-thread-5] DEBUG c.m.queue.RabbitMQMessageQueue - Message acknowledged: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T15:26:02.901620200Z}
+2026-03-27 22:26:02.949 [pool-1-thread-5] DEBUG c.m.queue.RabbitMQMessageQueue - Message acknowledged: NotificationMessage{orderId='ORDER-12345', userId='USER-67890', content='Your order has been confirmed', timestamp=2026-03-27T15:26:02.901620200Z}
+2026-03-27 22:28:37.776 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.HttpServerRunner - HTTP Server stopped
+2026-03-27 22:28:37.788 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.queue.RabbitMQMessageQueue - MessageQueue closed successfully
+2026-03-27 22:28:37.788 [com.messagequeue.producer.PublisherApplication.main()] INFO  c.m.producer.PublisherApplication - Publisher shutdown gracefully
